@@ -82,8 +82,8 @@ The application loads the saved machine learning model and does not require retr
 
 ## Project Links
 
-- Live Streamlit Application: To be added after deployment
-- Video Demonstration: To be added after recording
+- Live Streamlit Application: https://mgis355-p2-zborowski-b2szmpnedi8kz9igdbaxku.streamlit.app/
+- Video Demonstration: https://youtu.be/iovUSHMaNio
 
 ## Author
 
