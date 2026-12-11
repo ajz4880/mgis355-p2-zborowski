@@ -1,0 +1,20 @@
+# Individual shot-level data
+data/pll_shots_clean.csv
+data/test_predictions.csv
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Mac system files
+.DS_Store
+.vscode/
+
+# Credentials and secrets
+.env
+.streamlit/secrets.toml

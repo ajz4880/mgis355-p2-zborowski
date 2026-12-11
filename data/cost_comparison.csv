@@ -1,0 +1,4 @@
+Model,Threshold,Accuracy,True Negatives,False Positives,False Negatives,True Positives,Total Cost,Cost per 100 Shots
+Baseline (Prior),0.55,0.483493077742279,908,0,970,0,970,51.6506922257721
+Logistic Regression,0.65,0.5106496272630457,878,30,889,81,979,52.12992545260916
+Decision Tree (Depth 4),0.95,0.483493077742279,908,0,970,0,970,51.6506922257721

@@ -1,0 +1,19 @@
+{
+    "selected_threshold": 0.65,
+    "features": [
+        "distance_yards",
+        "angle_degrees"
+    ],
+    "feature_ranges": {
+        "distance_yards": {
+            "min": 4.076146358486465,
+            "max": 29.48797882293272
+        },
+        "angle_degrees": {
+            "min": -88.8542371618249,
+            "max": 89.67071753615333
+        }
+    },
+    "baseline_save_probability": 0.538800220143093,
+    "sklearn_version": "1.9.1"
+}
